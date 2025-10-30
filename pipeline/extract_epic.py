@@ -60,13 +60,15 @@ def get_game_description(game_obj: dict) -> str:
     return game_obj['description']
 
 
-def get_tags(game_obj: dict) -> list[str]:
+def get_tags(game_obj: dict) ->list[str]:
     """Returns tag ids from game json object."""
-    game_tags = []
-    tags = game_obj['tags']
-    for tag in tags:
-        game_tags.append(tag['name'])
-    return game_tags
+    """TODO: Implement this function"""
+    tags = []
+    if 'tags' in game_obj and game_obj['tags']:
+        for tag in game_obj['tags']:
+            if 'name' in tag:
+                tags.append(tag['name'])
+    return tags
 
 
 def get_developer(game_obj: dict) -> str:
@@ -77,9 +79,10 @@ def get_developer(game_obj: dict) -> str:
 def get_publisher(game_obj: dict) -> str:
     """Returns publisher from game json object."""
     return game_obj['publisherDisplayName']
-
-
-def get_price(game_obj: dict) -> float:
+def get_price(game_obj: dict) ->float:
+    """Returns price from game json object."""
+    """TODO: Implement this function"""
+    pass
     """Returns price from game json object."""
     return game_obj['currentPrice']/100
 
