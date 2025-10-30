@@ -52,9 +52,9 @@ def get_developer(links: list) -> str:
     return [t.text for t in links if 'games?developers=' in t['href']][0]
 
 
-def get_publisher(links: list) -> str:
-    '''Returns a string of the publisher's name,
-    given a game soup.'''
+def get_publisher(links: list) ->str:
+    """Returns a string of the publisher's name,
+    given a game soup."""
     return [t.text for t in links if 'games?publishers=' in t['href']][0]
 
 
