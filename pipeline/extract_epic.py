@@ -137,9 +137,6 @@ def epic_extract_process(config):
     """Extract details from all new games originating from epic games
     in the last 24 hours."""
     games = get_games_data(config)
-    if len(games) > 0:
-        games_details = get_all_games_details(games)
-        return games_details
     return []
 
 
